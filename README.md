@@ -1,4 +1,4 @@
-# Scalingo Operator v1.4.0
+# Scalingo Operator v1.5.0
 
 The Scalingo Operator can deploy and undeploy PostgreSQL, MySQL, OpenSearch and Valkey instances hosted on dedicated resources on [Scalingo platform](https://scalingo.com/) from a [Kubernetes](https://kubernetes.io/) cluster.
 
